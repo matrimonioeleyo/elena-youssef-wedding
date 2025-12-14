@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Elena & Youssef</title>
+  <style>
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;margin:0;background:#fafafa;color:#111}
+    .wrap{max-width:720px;margin:0 auto;padding:28px}
+    .card{background:#fff;border-radius:16px;padding:26px;box-shadow:0 10px 30px rgba(0,0,0,.07)}
+    h1{margin:0 0 8px;font-size:34px;letter-spacing:.5px}
+    .sub{margin:0 0 18px;color:#444;line-height:1.5}
+    .section{margin-top:18px;padding-top:18px;border-top:1px solid #eee}
+    .label{font-weight:600;margin-bottom:6px}
+    .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace}
+    .box{background:#f6f6f6;border-radius:12px;padding:14px;line-height:1.6}
+    .btn{display:inline-block;margin-top:10px;padding:12px 14px;border-radius:12px;background:#111;color:#fff;text-decoration:none}
+    .note{margin-top:16px;color:#666;font-size:14px}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>Elena &amp; Youssef</h1>
+      <p class="sub">
+        Il giorno più bello per noi sarà condividerlo con le persone che amiamo.<br/>
+        La vostra presenza è il regalo più prezioso.
+      </p>
+
+      <div class="section">
+        <div class="label">Regalo di nozze</div>
+        <p class="sub">
+          Se desiderate farci un regalo, potete contribuire al nostro progetto di vita insieme
+          in modo semplice e libero tramite bonifico bancario.
+        </p>
+
+        <div class="box">
+          <div><span class="label">Intestatario:</span> <span class="mono">INSERISCI INTESTATARIO</span></div>
+          <div><span class="label">IBAN:</span> <span class="mono">INSERISCI IBAN</span></div>
+          <div><span class="label">Causale:</span> <span class="mono">Regalo di nozze – Elena e Youssef</span></div>
+        </div>
+
+        <a class="btn" href="#" onclick="copyIban(); return false;">Copia IBAN</a>
+        <p class="note">Suggerimento: per discrezione, non inserire l’IBAN sugli inviti. Metti solo il link a questa pagina.</p>
+      </div>
+
+      <div class="section">
+        <p class="sub"><strong>Grazie di cuore</strong> per essere parte della nostra storia.</p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function copyIban(){
+      const iban = "INSERISCI IBAN";
+      navigator.clipboard.writeText(iban).then(()=>{
+        alert("IBAN copiato!");
+      }).catch(()=>{
+        alert("Copia non disponibile. Seleziona e copia manualmente l'IBAN.");
+      });
+    }
+  </script>
+</body>
+</html>
